@@ -1,13 +1,13 @@
 Welcome to the LearnApacheIsis wiki!<br>
 **1. Generating App**<br>
-mvn archetype:generate  \<br>
-    -D archetypeGroupId=org.apache.isis.archetype \<br>
-    -D archetypeArtifactId=simpleapp-archetype \<br>
-    -D archetypeVersion=1.10.0 \<br>
-    -D groupId=com.mycompany \<br>
-    -D artifactId=_myapp_ \<br>
-    -D version=1.0-SNAPSHOT \<br>
-    -B<br>
+mvn archetype:generate  \
+    -D archetypeGroupId=org.apache.isis.archetype \
+    -D archetypeArtifactId=simpleapp-archetype \
+    -D archetypeVersion=1.10.0 \
+    -D groupId=com.mycompany \
+    -D artifactId=_myapp_ \
+    -D version=1.0-SNAPSHOT \
+    -B
 Attention: _artifactID must be myapp_, O.W you will get some unexpected errors.<br>
            _the maven version should be old_(Eg,3.0.5), not to use the latest for isis.<br>
            You better download the archetype by _using VPN_, O.W some resources are hard to download and you will be waiting.<br>
