@@ -1,0 +1,24 @@
+Welcome to the LearnApacheIsis wiki!
+**1. Generating App**
+mvn archetype:generate  \
+    -D archetypeGroupId=org.apache.isis.archetype \
+    -D archetypeArtifactId=simpleapp-archetype \
+    -D archetypeVersion=1.10.0 \
+    -D groupId=com.mycompany \
+    -D artifactId=_myapp_ \
+    -D version=1.0-SNAPSHOT \
+    -B
+Attention: _artifactID must be myapp_, O.W you will get some unexpected errors.
+           _the maven version should be old_(Eg,3.0.5), not to use the latest for isis.
+           You better download the archetype by _using VPN_, O.W some resources are hard to download and you will be waiting.
+**2.  Build App**
+mvn clean install
+
+**3. Running App**
+Method one: java -jar webapp/target/myapp-webapp-1.0-SNAPSHOT-jetty-console.jar
+Method two: configuration
+            main class: prg.apache.isis.WebServer
+            Program parameters: --type SERVER_PROTOTYPE --port 8080
+            working directory: choosing your project webapp directory
+            use classpath of mod: choosing your project webapp directory
+            choose maven goal, and dom directory and first one for datanucleus:enhance 
