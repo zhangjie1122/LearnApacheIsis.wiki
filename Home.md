@@ -1,5 +1,5 @@
 Welcome to the LearnApacheIsis wiki!
-**1. Generating App**
+**1. Generating App**<br>
 mvn archetype:generate  \
     -D archetypeGroupId=org.apache.isis.archetype \
     -D archetypeArtifactId=simpleapp-archetype \
